@@ -8,14 +8,14 @@ Self-taught builder from Maine. I work mostly in Python and TypeScript, with Rus
 
 ## Featured work
 
-### 🚀 Maineiac Snipe: Solana trading bot
+### 🚀 [Maineiac Snipe](https://github.com/Jrich82/Maineiac-Snipe): Solana trading bot
 A pump.fun scanner and trading bot that **runs in paper mode by default** and treats real funds as a hazard.
 - Live trading requires two separate switches. Loss caps per buy, per day and on total exposure cannot be turned off.
 - On-chain execution goes `pending → sent → open`. The position is written *before* broadcast, confirmed via `getSignatureStatuses` and filled from actual balance changes. A reconciler finishes anything left in flight.
 - A decision journal records every candidate, bought or not, so any entry rule has to beat a measured base rate.
 - **313 tests** run in GitHub Actions on every push. A five-agent code review is tracked in the repo, along with its fixes.
 
-`Python` `Solana` `Jupiter` `React` · *repo private, walkthrough on request*
+`Python` `Solana` `Jupiter` `React`
 
 ### 🎲 CyberDice: provably fair casino on Solana
 13 games (dice, cards and originals) built on **commit-reveal randomness**. The server seed's hash is published before you bet and revealed after, so any result can be reproduced at `/provably-fair`. The house edge is shown on every game.
