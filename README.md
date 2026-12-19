@@ -54,5 +54,8 @@ Elo and EPA power ratings blended with market prices for Polymarket/Kalshi, judg
 
 ## Contact
 
-<!-- Add the ways you want people to reach you, e.g. X/Telegram handle, LinkedIn, or a contact email -->
 Open to engineering roles in crypto, especially trading infrastructure and Solana development.
+
+- **Email:** [jarjlw1821@gmail.com](mailto:jarjlw1821@gmail.com)
+- **Telegram:** [@JonnyRico82](https://t.me/JonnyRico82)
+- **X:** [@jon_rich1982](https://x.com/jon_rich1982)
